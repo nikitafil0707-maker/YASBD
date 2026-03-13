@@ -1,0 +1,86 @@
+body{
+  margin: 0px;
+  background-color: #595959;
+}
+
+h1 {
+  font-size: 40px;
+  background-color: #808080;
+}
+
+a {
+  padding-left:70px;
+  background-color: #808080;
+  font-size: 19px
+}
+
+h2 {
+  color:#000000;
+  font-size: 23px;
+  background-color: #808080;
+}
+
+header {
+  height: 100px;
+  background-color: #808080;
+}
+
+.selka {
+  padding-left:200px;
+  background-color: #808080
+}
+
+h3 {
+  font-size: 50px;
+}
+
+a{
+  background: #808080;
+  color: #1c1c1c;
+  diplay: block;
+  font: bold 20px sans-serif;
+  padding: 10px 25px;
+  text-align: conter;
+  text-decoration: none; 
+}
+
+footer {
+
+  background-color: #2b2b2b;
+  padding-top: 10px;
+}
+
+h5 {
+  color:#706d6d;
+  font-size: 17px;
+}
+
+p1 {
+  font-size: 30px;
+  color: #cc3df0;
+}
+
+p2 {
+  font-size: 30px;
+  color: #ded9d9;
+}
+
+p3 {
+  font-size: 30px;
+  color: #5398d8;
+}
+
+p4 {
+  font-size: 30px;
+  color: #47195c;
+}
+
+p5 {
+  font-size: 30px;
+  color: #ce7829;
+}
+
+p6 {
+  font-size: 30px;
+  color: #7388ff;
+}
